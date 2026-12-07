@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "width": 4.2,
+  "depth": 7.2,
+  "ceiling": 6.0,
+  "margin": 0.3,
+  "arrival_radius": 0.45,
+  "arrival_height": 1.0,
+  "range_ttl": 1.2,
+  "height_ttl": 1.0,
+  "max_rms": 1.5,
+  "min_separation": 0.6,
+  "use_height": true,
+  "flat_height": 1.6,
+  "route_mode": "path",
+  "turn_lead": 0.0,
+  "position_source": "onboard",
+  "external_vendor": "Vicon",
+  "external_ttl": 0.5,
+  "external_agree": 1.0,
+  "external_calib": {},
+  "anchors": {
+    "0": [
+      0.0,
+      7.2,
+      1.6
+    ],
+    "1": [
+      4.2,
+      7.2,
+      1.6
+    ],
+    "2": [
+      0.0,
+      0.0,
+      1.6
+    ],
+    "3": [
+      4.2,
+      0.0,
+      1.6
+    ]
+  },
+  "vehicles": [
+    {
+      "number": 1,
+      "tag": 3,
+      "mac": "F0:F5:BD:B4:FC:58",
+      "name": "地瓜定制",
+      "route": [
+        {
+          "x": 2.44,
+          "y": 4.6,
+          "z": 1.0
+        },
+        {
+          "x": 0.89,
+          "y": 2.84,
+          "z": 1.0
+        },
+        {
+          "x": 0.66,
+          "y": 0.71,
+          "z": 1.0
+        }
+      ],
+      "loop": false,
+      "turn_sign": -1,
+      "turn_gain": 50.0,
+      "climb_gain": 1000.0,
+      "calibrated": true,
+      "external_name": ""
+    },
+    {
+      "number": 2,
+      "tag": 1,
+      "mac": "F0:F5:BD:B4:F6:A4",
+      "name": "馨翼仿生·AERO",
+      "route": [],
+      "loop": false,
+      "turn_sign": -1,
+      "turn_gain": 800.0,
+      "climb_gain": 1000.0,
+      "calibrated": false,
+      "external_name": ""
+    }
+  ]
+}

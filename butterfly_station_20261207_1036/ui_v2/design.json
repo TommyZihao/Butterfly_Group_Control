@@ -1,0 +1,814 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T09:16:41.530672+00:00",
+  "title": "Design System: ButterVox蝶舞集群工作台 · Qt v2",
+  "extensions": {
+    "colorMeta": {
+      "background": {
+        "role": "neutral",
+        "displayName": "Background",
+        "tonalRamp": [
+          "oklch(15.00% 0.0017 264.53)",
+          "oklch(26.43% 0.0034 264.53)",
+          "oklch(37.86% 0.0049 264.53)",
+          "oklch(49.29% 0.0057 264.53)",
+          "oklch(60.71% 0.0057 264.53)",
+          "oklch(72.14% 0.0049 264.53)",
+          "oklch(83.57% 0.0032 264.53)",
+          "oklch(95.00% 0.0010 264.53)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "tonalRamp": [
+          "oklch(15.00% 0.0000 89.88)",
+          "oklch(26.43% 0.0000 89.88)",
+          "oklch(37.86% 0.0000 89.88)",
+          "oklch(49.29% 0.0000 89.88)",
+          "oklch(60.71% 0.0000 89.88)",
+          "oklch(72.14% 0.0000 89.88)",
+          "oklch(83.57% 0.0000 89.88)",
+          "oklch(95.00% 0.0000 89.88)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Text",
+        "tonalRamp": [
+          "oklch(15.00% 0.0123 261.83)",
+          "oklch(26.43% 0.0247 261.83)",
+          "oklch(37.86% 0.0349 261.83)",
+          "oklch(49.29% 0.0411 261.83)",
+          "oklch(60.71% 0.0411 261.83)",
+          "oklch(72.14% 0.0349 261.83)",
+          "oklch(83.57% 0.0226 261.83)",
+          "oklch(95.00% 0.0074 261.83)"
+        ]
+      },
+      "secondary": {
+        "role": "neutral",
+        "displayName": "Secondary",
+        "tonalRamp": [
+          "oklch(15.00% 0.0120 260.31)",
+          "oklch(26.43% 0.0239 260.31)",
+          "oklch(37.86% 0.0339 260.31)",
+          "oklch(49.29% 0.0399 260.31)",
+          "oklch(60.71% 0.0399 260.31)",
+          "oklch(72.14% 0.0339 260.31)",
+          "oklch(83.57% 0.0219 260.31)",
+          "oklch(95.00% 0.0072 260.31)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Accent",
+        "tonalRamp": [
+          "oklch(15.00% 0.0649 264.32)",
+          "oklch(26.43% 0.1298 264.32)",
+          "oklch(37.86% 0.1840 264.32)",
+          "oklch(49.29% 0.2164 264.32)",
+          "oklch(60.71% 0.2164 264.32)",
+          "oklch(72.14% 0.1840 264.32)",
+          "oklch(83.57% 0.1190 264.32)",
+          "oklch(95.00% 0.0390 264.32)"
+        ]
+      },
+      "accent-hover": {
+        "role": "primary",
+        "displayName": "Accent Hover",
+        "tonalRamp": [
+          "oklch(15.00% 0.0585 264.22)",
+          "oklch(26.43% 0.1170 264.22)",
+          "oklch(37.86% 0.1658 264.22)",
+          "oklch(49.29% 0.1950 264.22)",
+          "oklch(60.71% 0.1950 264.22)",
+          "oklch(72.14% 0.1658 264.22)",
+          "oklch(83.57% 0.1073 264.22)",
+          "oklch(95.00% 0.0351 264.22)"
+        ]
+      },
+      "accent-disabled": {
+        "role": "primary",
+        "displayName": "Accent Disabled",
+        "tonalRamp": [
+          "oklch(15.00% 0.0168 268.22)",
+          "oklch(26.43% 0.0335 268.22)",
+          "oklch(37.86% 0.0475 268.22)",
+          "oklch(49.29% 0.0559 268.22)",
+          "oklch(60.71% 0.0559 268.22)",
+          "oklch(72.14% 0.0475 268.22)",
+          "oklch(83.57% 0.0307 268.22)",
+          "oklch(95.00% 0.0101 268.22)"
+        ]
+      },
+      "focus": {
+        "role": "primary",
+        "displayName": "Focus",
+        "tonalRamp": [
+          "oklch(15.00% 0.0404 267.07)",
+          "oklch(26.43% 0.0808 267.07)",
+          "oklch(37.86% 0.1144 267.07)",
+          "oklch(49.29% 0.1346 267.07)",
+          "oklch(60.71% 0.1346 267.07)",
+          "oklch(72.14% 0.1144 267.07)",
+          "oklch(83.57% 0.0740 267.07)",
+          "oklch(95.00% 0.0242 267.07)"
+        ]
+      },
+      "selection": {
+        "role": "neutral",
+        "displayName": "Selection",
+        "tonalRamp": [
+          "oklch(15.00% 0.0107 268.29)",
+          "oklch(26.43% 0.0214 268.29)",
+          "oklch(37.86% 0.0303 268.29)",
+          "oklch(49.29% 0.0357 268.29)",
+          "oklch(60.71% 0.0357 268.29)",
+          "oklch(72.14% 0.0303 268.29)",
+          "oklch(83.57% 0.0196 268.29)",
+          "oklch(95.00% 0.0064 268.29)"
+        ]
+      },
+      "selected-row": {
+        "role": "neutral",
+        "displayName": "Selected Row",
+        "tonalRamp": [
+          "oklch(15.00% 0.0060 267.29)",
+          "oklch(26.43% 0.0119 267.29)",
+          "oklch(37.86% 0.0169 267.29)",
+          "oklch(49.29% 0.0199 267.29)",
+          "oklch(60.71% 0.0199 267.29)",
+          "oklch(72.14% 0.0169 267.29)",
+          "oklch(83.57% 0.0109 267.29)",
+          "oklch(95.00% 0.0036 267.29)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Border",
+        "tonalRamp": [
+          "oklch(15.00% 0.0040 262.38)",
+          "oklch(26.43% 0.0080 262.38)",
+          "oklch(37.86% 0.0113 262.38)",
+          "oklch(49.29% 0.0133 262.38)",
+          "oklch(60.71% 0.0133 262.38)",
+          "oklch(72.14% 0.0113 262.38)",
+          "oklch(83.57% 0.0073 262.38)",
+          "oklch(95.00% 0.0024 262.38)"
+        ]
+      },
+      "control-border": {
+        "role": "neutral",
+        "displayName": "Control Border",
+        "tonalRamp": [
+          "oklch(15.00% 0.0056 258.35)",
+          "oklch(26.43% 0.0111 258.35)",
+          "oklch(37.86% 0.0158 258.35)",
+          "oklch(49.29% 0.0185 258.35)",
+          "oklch(60.71% 0.0185 258.35)",
+          "oklch(72.14% 0.0158 258.35)",
+          "oklch(83.57% 0.0102 258.35)",
+          "oklch(95.00% 0.0033 258.35)"
+        ]
+      },
+      "control-hover": {
+        "role": "neutral",
+        "displayName": "Control Hover",
+        "tonalRamp": [
+          "oklch(15.00% 0.0035 264.51)",
+          "oklch(26.43% 0.0069 264.51)",
+          "oklch(37.86% 0.0098 264.51)",
+          "oklch(49.29% 0.0115 264.51)",
+          "oklch(60.71% 0.0115 264.51)",
+          "oklch(72.14% 0.0098 264.51)",
+          "oklch(83.57% 0.0063 264.51)",
+          "oklch(95.00% 0.0021 264.51)"
+        ]
+      },
+      "control-hover-border": {
+        "role": "neutral",
+        "displayName": "Control Hover Border",
+        "tonalRamp": [
+          "oklch(15.00% 0.0123 260.13)",
+          "oklch(26.43% 0.0246 260.13)",
+          "oklch(37.86% 0.0348 260.13)",
+          "oklch(49.29% 0.0409 260.13)",
+          "oklch(60.71% 0.0409 260.13)",
+          "oklch(72.14% 0.0348 260.13)",
+          "oklch(83.57% 0.0225 260.13)",
+          "oklch(95.00% 0.0074 260.13)"
+        ]
+      },
+      "control-pressed": {
+        "role": "neutral",
+        "displayName": "Control Pressed",
+        "tonalRamp": [
+          "oklch(15.00% 0.0057 263.01)",
+          "oklch(26.43% 0.0115 263.01)",
+          "oklch(37.86% 0.0162 263.01)",
+          "oklch(49.29% 0.0191 263.01)",
+          "oklch(60.71% 0.0191 263.01)",
+          "oklch(72.14% 0.0162 263.01)",
+          "oklch(83.57% 0.0105 263.01)",
+          "oklch(95.00% 0.0034 263.01)"
+        ]
+      },
+      "disabled-background": {
+        "role": "neutral",
+        "displayName": "Disabled Background",
+        "tonalRamp": [
+          "oklch(15.00% 0.0017 264.53)",
+          "oklch(26.43% 0.0034 264.53)",
+          "oklch(37.86% 0.0049 264.53)",
+          "oklch(49.29% 0.0057 264.53)",
+          "oklch(60.71% 0.0057 264.53)",
+          "oklch(72.14% 0.0049 264.53)",
+          "oklch(83.57% 0.0032 264.53)",
+          "oklch(95.00% 0.0010 264.53)"
+        ]
+      },
+      "disabled-text": {
+        "role": "neutral",
+        "displayName": "Disabled Text",
+        "tonalRamp": [
+          "oklch(15.00% 0.0089 260.30)",
+          "oklch(26.43% 0.0178 260.30)",
+          "oklch(37.86% 0.0252 260.30)",
+          "oklch(49.29% 0.0296 260.30)",
+          "oklch(60.71% 0.0296 260.30)",
+          "oklch(72.14% 0.0252 260.30)",
+          "oklch(83.57% 0.0163 260.30)",
+          "oklch(95.00% 0.0053 260.30)"
+        ]
+      },
+      "disabled-border": {
+        "role": "neutral",
+        "displayName": "Disabled Border",
+        "tonalRamp": [
+          "oklch(15.00% 0.0040 262.38)",
+          "oklch(26.43% 0.0080 262.38)",
+          "oklch(37.86% 0.0113 262.38)",
+          "oklch(49.29% 0.0133 262.38)",
+          "oklch(60.71% 0.0133 262.38)",
+          "oklch(72.14% 0.0113 262.38)",
+          "oklch(83.57% 0.0073 262.38)",
+          "oklch(95.00% 0.0024 262.38)"
+        ]
+      },
+      "status-background": {
+        "role": "neutral",
+        "displayName": "Status Background",
+        "tonalRamp": [
+          "oklch(15.00% 0.0027 258.34)",
+          "oklch(26.43% 0.0055 258.34)",
+          "oklch(37.86% 0.0077 258.34)",
+          "oklch(49.29% 0.0091 258.34)",
+          "oklch(60.71% 0.0091 258.34)",
+          "oklch(72.14% 0.0077 258.34)",
+          "oklch(83.57% 0.0050 258.34)",
+          "oklch(95.00% 0.0016 258.34)"
+        ]
+      },
+      "status-text": {
+        "role": "neutral",
+        "displayName": "Status Text",
+        "tonalRamp": [
+          "oklch(15.00% 0.0129 259.72)",
+          "oklch(26.43% 0.0257 259.72)",
+          "oklch(37.86% 0.0364 259.72)",
+          "oklch(49.29% 0.0428 259.72)",
+          "oklch(60.71% 0.0428 259.72)",
+          "oklch(72.14% 0.0364 259.72)",
+          "oklch(83.57% 0.0236 259.72)",
+          "oklch(95.00% 0.0077 259.72)"
+        ]
+      },
+      "notice-background": {
+        "role": "primary",
+        "displayName": "Notice Background",
+        "tonalRamp": [
+          "oklch(15.00% 0.0064 268.43)",
+          "oklch(26.43% 0.0127 268.43)",
+          "oklch(37.86% 0.0180 268.43)",
+          "oklch(49.29% 0.0212 268.43)",
+          "oklch(60.71% 0.0212 268.43)",
+          "oklch(72.14% 0.0180 268.43)",
+          "oklch(83.57% 0.0116 268.43)",
+          "oklch(95.00% 0.0038 268.43)"
+        ]
+      },
+      "notice-text": {
+        "role": "primary",
+        "displayName": "Notice Text",
+        "tonalRamp": [
+          "oklch(15.00% 0.0410 263.02)",
+          "oklch(26.43% 0.0819 263.02)",
+          "oklch(37.86% 0.1160 263.02)",
+          "oklch(49.29% 0.1365 263.02)",
+          "oklch(60.71% 0.1365 263.02)",
+          "oklch(72.14% 0.1160 263.02)",
+          "oklch(83.57% 0.0751 263.02)",
+          "oklch(95.00% 0.0246 263.02)"
+        ]
+      },
+      "table-alternate": {
+        "role": "neutral",
+        "displayName": "Table Alternate",
+        "tonalRamp": [
+          "oklch(15.00% 0.0012 271.37)",
+          "oklch(26.43% 0.0025 271.37)",
+          "oklch(37.86% 0.0035 271.37)",
+          "oklch(49.29% 0.0041 271.37)",
+          "oklch(60.71% 0.0041 271.37)",
+          "oklch(72.14% 0.0035 271.37)",
+          "oklch(83.57% 0.0023 271.37)",
+          "oklch(95.00% 0.0007 271.37)"
+        ]
+      },
+      "table-header": {
+        "role": "neutral",
+        "displayName": "Table Header",
+        "tonalRamp": [
+          "oklch(15.00% 0.0017 264.53)",
+          "oklch(26.43% 0.0034 264.53)",
+          "oklch(37.86% 0.0049 264.53)",
+          "oklch(49.29% 0.0057 264.53)",
+          "oklch(60.71% 0.0057 264.53)",
+          "oklch(72.14% 0.0049 264.53)",
+          "oklch(83.57% 0.0032 264.53)",
+          "oklch(95.00% 0.0010 264.53)"
+        ]
+      },
+      "table-rule": {
+        "role": "neutral",
+        "displayName": "Table Rule",
+        "tonalRamp": [
+          "oklch(15.00% 0.0026 264.52)",
+          "oklch(26.43% 0.0052 264.52)",
+          "oklch(37.86% 0.0074 264.52)",
+          "oklch(49.29% 0.0087 264.52)",
+          "oklch(60.71% 0.0087 264.52)",
+          "oklch(72.14% 0.0074 264.52)",
+          "oklch(83.57% 0.0048 264.52)",
+          "oklch(95.00% 0.0016 264.52)"
+        ]
+      },
+      "scrollbar": {
+        "role": "neutral",
+        "displayName": "Scrollbar",
+        "tonalRamp": [
+          "oklch(15.00% 0.0080 259.05)",
+          "oklch(26.43% 0.0160 259.05)",
+          "oklch(37.86% 0.0227 259.05)",
+          "oklch(49.29% 0.0267 259.05)",
+          "oklch(60.71% 0.0267 259.05)",
+          "oklch(72.14% 0.0227 259.05)",
+          "oklch(83.57% 0.0147 259.05)",
+          "oklch(95.00% 0.0048 259.05)"
+        ]
+      },
+      "success": {
+        "role": "secondary",
+        "displayName": "Success",
+        "tonalRamp": [
+          "oklch(15.00% 0.0294 159.33)",
+          "oklch(26.43% 0.0587 159.33)",
+          "oklch(37.86% 0.0832 159.33)",
+          "oklch(49.29% 0.0979 159.33)",
+          "oklch(60.71% 0.0979 159.33)",
+          "oklch(72.14% 0.0832 159.33)",
+          "oklch(83.57% 0.0538 159.33)",
+          "oklch(95.00% 0.0176 159.33)"
+        ]
+      },
+      "danger": {
+        "role": "secondary",
+        "displayName": "Danger",
+        "tonalRamp": [
+          "oklch(15.00% 0.0472 17.36)",
+          "oklch(26.43% 0.0944 17.36)",
+          "oklch(37.86% 0.1338 17.36)",
+          "oklch(49.29% 0.1574 17.36)",
+          "oklch(60.71% 0.1574 17.36)",
+          "oklch(72.14% 0.1338 17.36)",
+          "oklch(83.57% 0.0866 17.36)",
+          "oklch(95.00% 0.0283 17.36)"
+        ]
+      },
+      "danger-background": {
+        "role": "secondary",
+        "displayName": "Danger Background",
+        "tonalRamp": [
+          "oklch(15.00% 0.0046 12.42)",
+          "oklch(26.43% 0.0091 12.42)",
+          "oklch(37.86% 0.0129 12.42)",
+          "oklch(49.29% 0.0152 12.42)",
+          "oklch(60.71% 0.0152 12.42)",
+          "oklch(72.14% 0.0129 12.42)",
+          "oklch(83.57% 0.0083 12.42)",
+          "oklch(95.00% 0.0027 12.42)"
+        ]
+      },
+      "danger-hover": {
+        "role": "secondary",
+        "displayName": "Danger Hover",
+        "tonalRamp": [
+          "oklch(15.00% 0.0094 7.92)",
+          "oklch(26.43% 0.0188 7.92)",
+          "oklch(37.86% 0.0266 7.92)",
+          "oklch(49.29% 0.0313 7.92)",
+          "oklch(60.71% 0.0313 7.92)",
+          "oklch(72.14% 0.0266 7.92)",
+          "oklch(83.57% 0.0172 7.92)",
+          "oklch(95.00% 0.0056 7.92)"
+        ]
+      },
+      "danger-border": {
+        "role": "secondary",
+        "displayName": "Danger Border",
+        "tonalRamp": [
+          "oklch(15.00% 0.0154 7.52)",
+          "oklch(26.43% 0.0308 7.52)",
+          "oklch(37.86% 0.0436 7.52)",
+          "oklch(49.29% 0.0513 7.52)",
+          "oklch(60.71% 0.0513 7.52)",
+          "oklch(72.14% 0.0436 7.52)",
+          "oklch(83.57% 0.0282 7.52)",
+          "oklch(95.00% 0.0092 7.52)"
+        ]
+      },
+      "tooltip-border": {
+        "role": "neutral",
+        "displayName": "Tooltip Border",
+        "tonalRamp": [
+          "oklch(15.00% 0.0074 259.82)",
+          "oklch(26.43% 0.0148 259.82)",
+          "oklch(37.86% 0.0209 259.82)",
+          "oklch(49.29% 0.0246 259.82)",
+          "oklch(60.71% 0.0246 259.82)",
+          "oklch(72.14% 0.0209 259.82)",
+          "oklch(83.57% 0.0135 259.82)",
+          "oklch(95.00% 0.0044 259.82)"
+        ]
+      },
+      "map-border": {
+        "role": "neutral",
+        "displayName": "Map Border",
+        "tonalRamp": [
+          "oklch(15.00% 0.0074 259.82)",
+          "oklch(26.43% 0.0148 259.82)",
+          "oklch(37.86% 0.0210 259.82)",
+          "oklch(49.29% 0.0247 259.82)",
+          "oklch(60.71% 0.0247 259.82)",
+          "oklch(72.14% 0.0210 259.82)",
+          "oklch(83.57% 0.0136 259.82)",
+          "oklch(95.00% 0.0044 259.82)"
+        ]
+      },
+      "map-grid": {
+        "role": "neutral",
+        "displayName": "Map Grid",
+        "tonalRamp": [
+          "oklch(15.00% 0.0035 264.51)",
+          "oklch(26.43% 0.0070 264.51)",
+          "oklch(37.86% 0.0099 264.51)",
+          "oklch(49.29% 0.0116 264.51)",
+          "oklch(60.71% 0.0116 264.51)",
+          "oklch(72.14% 0.0099 264.51)",
+          "oklch(83.57% 0.0064 264.51)",
+          "oklch(95.00% 0.0021 264.51)"
+        ]
+      },
+      "map-axis": {
+        "role": "neutral",
+        "displayName": "Map Axis",
+        "tonalRamp": [
+          "oklch(15.00% 0.0115 261.86)",
+          "oklch(26.43% 0.0230 261.86)",
+          "oklch(37.86% 0.0326 261.86)",
+          "oklch(49.29% 0.0384 261.86)",
+          "oklch(60.71% 0.0384 261.86)",
+          "oklch(72.14% 0.0326 261.86)",
+          "oklch(83.57% 0.0211 261.86)",
+          "oklch(95.00% 0.0069 261.86)"
+        ]
+      },
+      "map-margin": {
+        "role": "neutral",
+        "displayName": "Map Margin",
+        "tonalRamp": [
+          "oklch(15.00% 0.0162 86.19)",
+          "oklch(26.43% 0.0324 86.19)",
+          "oklch(37.86% 0.0459 86.19)",
+          "oklch(49.29% 0.0540 86.19)",
+          "oklch(60.71% 0.0540 86.19)",
+          "oklch(72.14% 0.0459 86.19)",
+          "oklch(83.57% 0.0297 86.19)",
+          "oklch(95.00% 0.0097 86.19)"
+        ]
+      },
+      "map-anchor-unknown": {
+        "role": "neutral",
+        "displayName": "Map Anchor Unknown",
+        "tonalRamp": [
+          "oklch(15.00% 0.0104 260.00)",
+          "oklch(26.43% 0.0209 260.00)",
+          "oklch(37.86% 0.0296 260.00)",
+          "oklch(49.29% 0.0348 260.00)",
+          "oklch(60.71% 0.0348 260.00)",
+          "oklch(72.14% 0.0296 260.00)",
+          "oklch(83.57% 0.0191 260.00)",
+          "oklch(95.00% 0.0063 260.00)"
+        ]
+      },
+      "map-pose-stale": {
+        "role": "neutral",
+        "displayName": "Map Pose Stale",
+        "tonalRamp": [
+          "oklch(15.00% 0.0079 257.66)",
+          "oklch(26.43% 0.0159 257.66)",
+          "oklch(37.86% 0.0225 257.66)",
+          "oklch(49.29% 0.0264 257.66)",
+          "oklch(60.71% 0.0264 257.66)",
+          "oklch(72.14% 0.0225 257.66)",
+          "oklch(83.57% 0.0145 257.66)",
+          "oklch(95.00% 0.0048 257.66)"
+        ]
+      },
+      "route-teal": {
+        "role": "secondary",
+        "displayName": "Route Teal",
+        "tonalRamp": [
+          "oklch(15.00% 0.0276 203.59)",
+          "oklch(26.43% 0.0553 203.59)",
+          "oklch(37.86% 0.0783 203.59)",
+          "oklch(49.29% 0.0921 203.59)",
+          "oklch(60.71% 0.0921 203.59)",
+          "oklch(72.14% 0.0783 203.59)",
+          "oklch(83.57% 0.0507 203.59)",
+          "oklch(95.00% 0.0166 203.59)"
+        ]
+      },
+      "route-rust": {
+        "role": "secondary",
+        "displayName": "Route Rust",
+        "tonalRamp": [
+          "oklch(15.00% 0.0425 40.35)",
+          "oklch(26.43% 0.0850 40.35)",
+          "oklch(37.86% 0.1204 40.35)",
+          "oklch(49.29% 0.1417 40.35)",
+          "oklch(60.71% 0.1417 40.35)",
+          "oklch(72.14% 0.1204 40.35)",
+          "oklch(83.57% 0.0779 40.35)",
+          "oklch(95.00% 0.0255 40.35)"
+        ]
+      },
+      "route-violet": {
+        "role": "secondary",
+        "displayName": "Route Violet",
+        "tonalRamp": [
+          "oklch(15.00% 0.0378 293.81)",
+          "oklch(26.43% 0.0757 293.81)",
+          "oklch(37.86% 0.1072 293.81)",
+          "oklch(49.29% 0.1261 293.81)",
+          "oklch(60.71% 0.1261 293.81)",
+          "oklch(72.14% 0.1072 293.81)",
+          "oklch(83.57% 0.0694 293.81)",
+          "oklch(95.00% 0.0227 293.81)"
+        ]
+      },
+      "route-green": {
+        "role": "secondary",
+        "displayName": "Route Green",
+        "tonalRamp": [
+          "oklch(15.00% 0.0343 144.94)",
+          "oklch(26.43% 0.0686 144.94)",
+          "oklch(37.86% 0.0971 144.94)",
+          "oklch(49.29% 0.1143 144.94)",
+          "oklch(60.71% 0.1143 144.94)",
+          "oklch(72.14% 0.0971 144.94)",
+          "oklch(83.57% 0.0628 144.94)",
+          "oklch(95.00% 0.0206 144.94)"
+        ]
+      },
+      "route-rose": {
+        "role": "secondary",
+        "displayName": "Route Rose",
+        "tonalRamp": [
+          "oklch(15.00% 0.0441 357.63)",
+          "oklch(26.43% 0.0882 357.63)",
+          "oklch(37.86% 0.1250 357.63)",
+          "oklch(49.29% 0.1470 357.63)",
+          "oklch(60.71% 0.1470 357.63)",
+          "oklch(72.14% 0.1250 357.63)",
+          "oklch(83.57% 0.0809 357.63)",
+          "oklch(95.00% 0.0265 357.63)"
+        ]
+      },
+      "route-olive": {
+        "role": "secondary",
+        "displayName": "Route Olive",
+        "tonalRamp": [
+          "oklch(15.00% 0.0225 91.72)",
+          "oklch(26.43% 0.0450 91.72)",
+          "oklch(37.86% 0.0637 91.72)",
+          "oklch(49.29% 0.0750 91.72)",
+          "oklch(60.71% 0.0750 91.72)",
+          "oklch(72.14% 0.0637 91.72)",
+          "oklch(83.57% 0.0412 91.72)",
+          "oklch(95.00% 0.0135 91.72)"
+        ]
+      },
+      "route-blue": {
+        "role": "secondary",
+        "displayName": "Route Blue",
+        "tonalRamp": [
+          "oklch(15.00% 0.0356 248.41)",
+          "oklch(26.43% 0.0713 248.41)",
+          "oklch(37.86% 0.1010 248.41)",
+          "oklch(49.29% 0.1188 248.41)",
+          "oklch(60.71% 0.1188 248.41)",
+          "oklch(72.14% 0.1010 248.41)",
+          "oklch(83.57% 0.0653 248.41)",
+          "oklch(95.00% 0.0214 248.41)"
+        ]
+      },
+      "route-brown": {
+        "role": "secondary",
+        "displayName": "Route Brown",
+        "tonalRamp": [
+          "oklch(15.00% 0.0291 51.61)",
+          "oklch(26.43% 0.0582 51.61)",
+          "oklch(37.86% 0.0824 51.61)",
+          "oklch(49.29% 0.0970 51.61)",
+          "oklch(60.71% 0.0970 51.61)",
+          "oklch(72.14% 0.0824 51.61)",
+          "oklch(83.57% 0.0533 51.61)",
+          "oklch(95.00% 0.0175 51.61)"
+        ]
+      },
+      "route-slate": {
+        "role": "secondary",
+        "displayName": "Route Slate",
+        "tonalRamp": [
+          "oklch(15.00% 0.0064 250.77)",
+          "oklch(26.43% 0.0128 250.77)",
+          "oklch(37.86% 0.0181 250.77)",
+          "oklch(49.29% 0.0213 250.77)",
+          "oklch(60.71% 0.0213 250.77)",
+          "oklch(72.14% 0.0181 250.77)",
+          "oklch(83.57% 0.0117 250.77)",
+          "oklch(95.00% 0.0038 250.77)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "body": {
+        "displayName": "Body",
+        "purpose": "Native Qt stylesheet CSS pixel role; no explicit line-height or letter spacing."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Native Qt stylesheet CSS pixel role; no explicit line-height or letter spacing."
+      },
+      "brand": {
+        "displayName": "Brand",
+        "purpose": "Native Qt stylesheet CSS pixel role; no explicit line-height or letter spacing."
+      },
+      "section": {
+        "displayName": "Section",
+        "purpose": "Native Qt stylesheet CSS pixel role; no explicit line-height or letter spacing."
+      },
+      "table-header": {
+        "displayName": "Table Header",
+        "purpose": "Native Qt stylesheet CSS pixel role; no explicit line-height or letter spacing."
+      },
+      "nav-selected": {
+        "displayName": "Nav Selected",
+        "purpose": "Native Qt stylesheet CSS pixel role; no explicit line-height or letter spacing."
+      },
+      "map-label": {
+        "displayName": "Map Label",
+        "purpose": "QPainter QFont point size; not CSS pixels."
+      },
+      "map-empty": {
+        "displayName": "Map Empty",
+        "purpose": "QPainter QFont point size; not CSS pixels."
+      }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": []
+  },
+  "components": [
+    {
+      "name": "Secondary button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Literal native QPushButton translation; Qt screenshots remain authoritative. No separate primary/danger active token.",
+      "html": "<button class=\"ds-secondary\">Refresh ports</button><button class=\"ds-secondary\" disabled>Unavailable</button>",
+      "css": ".ds-secondary{font-family:\"Microsoft YaHei UI\",sans-serif;font-size:13px;background:#FFFFFF;color:#182337;border:1px solid #D8E0EC;border-radius:7px;padding:8px 14px;min-height:18px}.ds-secondary:hover{background:#F0F4FC}.ds-secondary:active{background:#E4EBF8}.ds-secondary:focus-visible{outline:none;border:2px solid #7192E9;padding:7px 13px}.ds-secondary:disabled{background:#F3F5F9;color:#8994A6;border-color:#E1E6EF}"
+    },
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Literal native QPushButton translation; Qt screenshots remain authoritative. No separate primary/danger active token.",
+      "html": "<button class=\"ds-primary\">Connect gateway</button><button class=\"ds-primary\" disabled>Unavailable</button>",
+      "css": ".ds-primary{font-family:\"Microsoft YaHei UI\",sans-serif;font-size:13px;background:#285CE6;color:#FFFFFF;border:1px solid #285CE6;border-radius:7px;padding:8px 14px;min-height:18px}.ds-primary:hover{background:#204EC7}.ds-primary:active{background:#285CE6}.ds-primary:focus-visible{outline:none;border:2px solid #7192E9;padding:7px 13px}.ds-primary:disabled{background:#B9C8EE;color:#FFFFFF;border-color:#B9C8EE}"
+    },
+    {
+      "name": "Danger button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Literal native QPushButton translation; Qt screenshots remain authoritative. No separate primary/danger active token.",
+      "html": "<button class=\"ds-danger\">Stop all wing motion · F8</button><button class=\"ds-danger\" disabled>Unavailable</button>",
+      "css": ".ds-danger{font-family:\"Microsoft YaHei UI\",sans-serif;font-size:13px;background:#FFF1F2;color:#A92F40;border:1px solid #E7BBC2;border-radius:7px;padding:8px 14px;min-height:18px}.ds-danger:hover{background:#FCE0E4}.ds-danger:active{background:#FFF1F2}.ds-danger:focus-visible{outline:none;border:2px solid #7192E9;padding:7px 13px}.ds-danger:disabled{background:#F3F5F9;color:#8994A6;border-color:#E1E6EF}"
+    },
+    {
+      "name": "Text field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "QLineEdit translation. Qt Fusion supplies native combo popup and spin controls.",
+      "html": "<input class=\"ds-field\" aria-label=\"Gateway MAC\" placeholder=\"Gateway MAC\"><input class=\"ds-field\" disabled aria-label=\"Unavailable\" value=\"Unavailable\">",
+      "css": ".ds-field{font-family:\"Microsoft YaHei UI\",sans-serif;font-size:13px;background:#FFFFFF;color:#182337;border:1px solid #D8E0EC;border-radius:6px;padding:7px 10px;min-height:18px}.ds-field:focus-visible{outline:none;border-color:#285CE6}.ds-field:disabled{background:#F3F5F9;color:#8994A6}.ds-field::selection{background:#DCE6FF}"
+    },
+    {
+      "name": "Page navigation",
+      "kind": "nav",
+      "refersTo": "nav-selected",
+      "description": "Full selected background. Native border:0 overrides generic focus border; no custom native nav focus ring exists.",
+      "html": "<nav class=\"ds-nav\"><button>Device discovery</button><button aria-current=\"page\">Route planning</button></nav>",
+      "css": ".ds-nav{display:grid;gap:8px;width:152px}.ds-nav button{font-family:\"Microsoft YaHei UI\",sans-serif;font-size:13px;border:0;border-radius:7px;text-align:left;padding:11px 15px;background:transparent;color:#627087}.ds-nav button:hover{background:#F4F6FA}.ds-nav button[aria-current]{background:#EAF0FF;color:#285CE6;font-weight:600}.ds-nav button:focus-visible{outline:none;padding:10px 14px}"
+    },
+    {
+      "name": "Source status",
+      "kind": "chip",
+      "refersTo": "status",
+      "description": "Read-only QLabel, not an interactive chip. Explicit simulation source label.",
+      "html": "<span class=\"ds-status\">Simulation / synthetic data</span>",
+      "css": ".ds-status{display:inline-block;font-family:\"Microsoft YaHei UI\",sans-serif;font-size:13px;background:#EEF2F8;color:#53627A;border-radius:5px;padding:6px 10px}"
+    },
+    {
+      "name": "Event notice",
+      "kind": "custom",
+      "refersTo": "notice",
+      "description": "Current event or next step; the blue surface does not imply success.",
+      "html": "<div class=\"ds-notice\">Simulation is active. All devices and readings are synthetic.</div>",
+      "css": ".ds-notice{font-family:\"Microsoft YaHei UI\",sans-serif;font-size:13px;background:#EAF0FF;color:#244998;border-radius:7px;padding:10px 14px}"
+    },
+    {
+      "name": "Task panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Flat QFrame translation; no shadow or hover elevation.",
+      "html": "<section class=\"ds-panel\"><h3>Wireless ranging evidence</h3><p>No ranging evidence yet. This does not establish a hardware fault.</p></section>",
+      "css": ".ds-panel{font-family:\"Microsoft YaHei UI\",sans-serif;font-size:13px;background:#FFFFFF;color:#182337;border:1px solid #E2E7F0;border-radius:10px;padding:20px 22px}.ds-panel h3{font-size:16px;font-weight:600;margin:0 0 14px}.ds-panel p{color:#627087;margin:0}"
+    },
+    {
+      "name": "Evidence table",
+      "kind": "custom",
+      "refersTo": "table-header",
+      "description": "Qt read-only whole-row single selection. Static HTML does not establish native interaction.",
+      "html": "<table class=\"ds-table\"><thead><tr><th>Anchor</th><th>Evidence</th><th>Updated</th></tr></thead><tbody><tr><td>A0</td><td>No evidence yet</td><td>—</td></tr><tr aria-selected=\"true\"><td>A1</td><td>Ranging is updating</td><td>0.2 s</td></tr></tbody></table>",
+      "css": ".ds-table{font-family:\"Microsoft YaHei UI\",sans-serif;font-size:13px;width:100%;border-collapse:collapse;color:#627087;background:#FFFFFF}.ds-table th{background:#F5F7FB;padding:11px 8px;font-weight:500;border-bottom:1px solid #E2E7F0}.ds-table td{height:29px;padding:8px;border-bottom:1px solid #EDF0F6}.ds-table td:first-child{color:#182337}.ds-table tr:nth-child(even){background:#FAFBFE}.ds-table tr[aria-selected]{background:#EBF1FF;color:#182337}"
+    }
+  ],
+  "narrative": {
+    "northStar": "清晰的设备工作台",
+    "overview": "用户确认的浅色工作台以白色工作区、冷灰分隔和蓝色操作建立清楚的层级。表格保留设备身份、单位与更新时间；地图以真实米制坐标表达场地、航点和回传位置。留白分开操作步骤，颜色帮助识别动作和证据状态。\n\n这是 Windows 原生 Qt Widgets / PySide6-Essentials 界面，使用 Qt Fusion 风格。六个独立页面承载连接与发现、蝴蝶机队、基站诊断、航线规划、场地与校准、运行日志；默认进入连接与发现。本文件记录 v2 实现，根目录 DESIGN.md 仍属于旧 Tk 界面。",
+    "keyCharacteristics": [
+      "浅色工作区与固定任务导航。",
+      "宽表格、分组表单和可伸缩米制地图。",
+      "蓝色动作与低饱和状态底色。",
+      "实机、仿真、无线证据和 USB 查询有明确文字。"
+    ],
+    "rules": [
+      {
+        "name": "The Evidence Rule",
+        "body": "绿色只能表达已取得的具体证据；“尚无测距证据”不能直接判为基站损坏，也不能写成硬件正常。",
+        "section": "colors"
+      },
+      {
+        "name": "The Source Label Rule",
+        "body": "仿真开启时保留“仿真 / 合成数据”“合成传感器仿真”“仿真已连接”及“退出示例仿真”；实机模式保留“实机 / 未连接”或“实机 / 已连接”。示例不能伪装成真实在线设备。",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do 保留白色工作面、冷灰间隔与清晰的分组层级。",
+      "Do 给数值标出单位，给诊断标出来源与更新时间。",
+      "Do 用整块底色、字色和字重共同表达当前导航。",
+      "Do 在仿真截图和界面保留明确的合成数据标识。",
+      "Do 将无线测距证据与当前 USB 设备的硬件查询分开解释。"
+    ],
+    "donts": [
+      "Don't 把 QWidget 的 13px 样式误记成 QApplication 的 10pt 字体。",
+      "Don't 用绿色把未知、无证据或过期信息写成健康正常。",
+      "Don't 把停止扑翼写成降落，或把退出航线写成停止全部。",
+      "Don't 用虚构在线设备填充实机空状态。",
+      "Don't 用 HTML 示意或生成图片代替原生 widget 验收截图。"
+    ]
+  }
+}
